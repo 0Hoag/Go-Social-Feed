@@ -1,0 +1,11 @@
+name: ForgeFlow fixture
+on:
+  pull_request:
+    branches: [forgeflow-test-base]
+permissions:
+  contents: read
+jobs:
+  forgeflow-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "ForgeFlow test check passed"
